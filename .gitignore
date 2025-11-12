@@ -1,0 +1,38 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.hypothesis/
+.venv/
+venv/
+.python-version
+.coverage
+coverage.xml
+
+# Java
+*.class
+target/
+out/
+build/
+.gradle/
+.settings/
+.project
+.classpath
+
+# Editors/IDE
+.idea/
+.vscode/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+
